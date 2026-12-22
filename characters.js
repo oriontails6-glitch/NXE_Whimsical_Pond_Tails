@@ -57,6 +57,20 @@ const ELDERS = [
     backName: "Serratia",
     role: "Nest Enforcer",
     bio: "Zero patience, unlimited energy. Will chase off a leaf, a cloud, or your bad attitude before breakfast is even served."
+  },
+  {
+    img: "images/eddie.png",
+    name: "Grandma Sriracha's #1.2",
+    backName: "Grandpa Eddie",
+    role: "Young-at-Heart Diplomat",
+    bio: "Officially the alliance grandpa despite being young, diplomatic, and mysteriously sporting antlers, a fluffy white beard, and a massive Shrek's Donkey grin. Keeps the peace with open hooves, a tiny ribbon-wrapped shield, and a heart pin dedicated to his favorite lady."
+  },
+  {
+    img: "images/nemo.png",
+    name: "The Overpowered Clownfish",
+    backName: "Nemo",
+    role: "The One Who Actually Has the Stats",
+    bio: "The real Nemo of the clan… except this version is ridiculously overpowered and still runs around with his favourite little backpack, stuffing every shiny crystal he sees into it like a hyperactive collector."
   }
 ];
 
@@ -137,6 +151,139 @@ const FAMILY = [
     backName: "EhabEseed",
     role: "The Legend with a Rope",
     bio: "Bearded, badge-wearing, first-aid-kit-carrying hero. Once swooped in and rescued the twins from literally being served on a pan. Absolute legend status: unlocked."
+  },
+  {
+    img: "images/neander.png",
+    name: "Billionaire Brainiac",
+    backName: "Uncle Neander",
+    role: "Rich, Powerful & Smart",
+    bio: "Lowers his shades for a smug wink while casually solving three alliance crises on a glowing gold tablet, decked out in custom orange-and-gold lion armor and antler fairy lights. Somehow rich, ripped, and the smartest buck in the snow."
+  },
+  {
+    img: "images/tas.png",
+    name: "Sir Say-Please",
+    backName: "Uncle Tasnim",
+    role: "Tuxedo Manners Enforcer",
+    bio: "Standing tall in a crisp tailored grey tuxedo, red bow tie, and a tiny holly-topped Santa hat, politely pausing the entire conversation until you say the magic word. Smooth, distinguished, and mildly judging your manners."
+  },
+  {
+    img: "images/torni.png",
+    name: "The Armored Tank",
+    backName: "Uncle Tornikotie",
+    role: "Rich & Unstoppable Lad",
+    bio: "Built like a medieval fortress in custom silver-and-gold plate armor, flexing massive shoulders under a fur-trimmed royal cape and jewel-encrusted golden antlers. Even the snowflakes bounce off his net worth."
+  },
+  {
+    img: "images/suki.png",
+    name: "The Candy-Cane Rooster",
+    backName: "Suki",
+    role: "Chaos Chicken Wildcard",
+    bio: "Skipped straight past \"reindeer outfit\" and went full fluffy yellow chicken onesie with antlers poking out the hood, skipping through the snow while waving a glowing candy cane. Nobody understands the strategy, yet the vibes are undefeated."
+  },
+  {
+    img: "images/sebbe.png",
+    name: "Dog Dad Supreme",
+    backName: "Uncle Sebbe",
+    role: "Camo-Clad Cuddle Tank",
+    bio: "Came to the woods with a fishing pole, a tackle box, and serious camo gear—immediately abandoned all fishing plans to kneel in the grass and get tackled by a grinning fluffy dog. Tough outdoorsman on the outside, complete mush on the inside."
+  },
+  {
+    img: "images/victoria.png",
+    name: "Badminton Bunny",
+    backName: "Aunt Victoriaaaa",
+    role: "Shuttlecock Sweetheart (1/2 of Penguin Duo)",
+    bio: "Lunging full-speed in her bunny-eared pink beanie and \"belongs to 337\" navy puffer jacket, clutching a badminton racket in one wing while a shuttlecock casually stays stuck to her beak. Ready to smash both birdies and hearts."
+  },
+  {
+    img: "images/337.png",
+    name: "Victoriaa's Loudmouth",
+    backName: "Uncle 337",
+    role: "The Certified Truth Bomb (2/2 of Penguin Duo)",
+    bio: "Proudly wears his gold \"belongs to victoriaa\" badge right next to a ticking bomb crest while yelling hot takes with rainbow stars popping out of his crown. Also somehow caused a tiny penguin behind him to slip flat on its face in the snow—zero apologies."
+  },
+  {
+    img: "images/chris.png",
+    name: "Gold-Rush Sheriff",
+    backName: "ChrisWgm",
+    role: "Tinsel Cowboy & Loot Hoarder",
+    bio: "Skipped the winter coat entirely to pull a wooden wagon overflowing with glowing gold bars in a full fringed cowboy outfit and tinsel-wrapped antlers. High-kicking through the snow with zero concern for frostbite or subtle flexing."
+  },
+  {
+    img: "images/ness.png",
+    name: "Autumn Log Lounger",
+    backName: "Ness",
+    role: "Cozy Forest Vacationer",
+    bio: "Somehow turned the middle of a golden autumn forest into a five-star spa retreat, lounging on a mossy log with sunglasses pushed up into her antlers and a big pink bow. Stress levels are currently unreachable—please leave a message after the crunchy leaf."
+  },
+  {
+    img: "images/cookie.png",
+    name: "Crumbs Everywhere",
+    backName: "Cookie Monster",
+    role: "Tangled Holiday Disaster",
+    bio: "Tried to decorate the tree, ended up completely wrapped in glowing Christmas lights like a festive blue burrito, and immediately gave up to demolish a giant chocolate chip cookie. Will be shedding crumbs out of his ugly sweater until next July."
+  },
+  {
+    img: "images/galhad.png",
+    name: "Sir Candy-Cane",
+    backName: "GalahadsSquire",
+    role: "Earnest Peppermint Champion",
+    bio: "Strikes a heroic knight lunge in his red-and-blue tunic while triumphantly raising a giant peppermint sword toward a tiny floating star. Pure heart, maximum drama, and ready to defend the kingdom from mild inconveniences."
+  },
+  {
+    img: "images/max.png",
+    name: "Santa's Favorite Child",
+    backName: "Auntie Max",
+    role: "Christmas Baby & Gift Hoarder",
+    bio: "Strutting through the snow in her red plaid coat with tiny jack-o'-lanterns dangling from her antlers, somehow balancing a gravity-defying skyscraper of presents. Legally incapable of buying just one gift for the family."
+  },
+  {
+    img: "images/shell.png",
+    name: "Pastel Beach Diva",
+    backName: "Shell_",
+    role: "Seashell Peace-Sign",
+    bio: "Strolling across a cotton-candy seashell beach in a pink puffer coat, flashing a bubbly peace sign with ice crystals and tiny shells dangling from her curly antlers. Somehow makes winter look like a tropical Barbie dreamhouse."
+  },
+  {
+    img: "images/pablo.png",
+    name: "Picasso of Petty",
+    backName: "Uncle Pablo",
+    role: "Paint-Splattered Roast Master",
+    bio: "Literally has a dripping paintbrush wedged in his antlers and paint all over his crayon-house sweater, standing arms-crossed in front of a chaotic portrait of a party-hat reindeer. Delivers unbothered side-eye and ruthless commentary while calling it \"modern art.\""
+  },
+  {
+    img: "images/mohammed.png",
+    name: "where do I go next?",
+    backName: "Mohammed",
+    role: "Cosmic Candy-Cane Knight",
+    bio: "Charging through the blizzard in flowing celestial-trimmed dark robes, crooked sunglasses, and a belt stuffed with scrolls while a glowing candy-cane sword floats dramatically behind him. If someone types \"rally\" in chat, he's already halfway there screaming."
+  },
+  {
+    img: "images/hua.png",
+    name: "Naptime Panda",
+    backName: "Aunt Huahua",
+    role: "Certified Bamboo Lounger",
+    bio: "Skipped the snow entirely to curl up in a cozy panda onesie—antlers poking straight out the hood—for a peaceful nap on a pile of bamboo logs. Probably dreaming about snacks while the rest of the alliance fights over Bear Trap."
+  },
+  {
+    img: "images/zaara.png",
+    name: "Zara (Just Keep Saying 'a')",
+    backName: "Zaraaaaaaaa",
+    role: "Royal Bell-Jangler",
+    bio: "Effortlessly striking a graceful red-carpet curtsey in her emerald velvet dress and gold-trimmed shawl while shiny jingle bells actively tumble off her tangled antlers. Runs on poise, warmth, and roughly seven extra A's."
+  },
+  {
+    img: "images/tanja.png",
+    name: "Marshmallow Monarch",
+    backName: "Auntie Tanja",
+    role: "Chief Cocoa & Nap Officer",
+    bio: "Soundly asleep against a stack of plush pillows in the middle of the snow, completely buried under forty pounds of marshmallows with a steaming mug of cocoa waiting politely beside her. Will respond to rallies shortly after her third nap."
+  },
+  {
+    img: "images/charles.png",
+    name: "Sunshine-in-Plaid",
+    backName: "CharlesRod",
+    role: "Sunshine & Prickly Vibes",
+    bio: "Waving joyfully in her rainbow scarf and red boots with long blonde hair, a daisy, and a tiny smiling cactus wearing a Santa hat perched right on her antlers. Sweet as a holiday cookie!"
   }
 ];
 
@@ -283,14 +430,6 @@ const DUCKLINGS = [
 }
 ];
 const FISHES = [
-   {
-      img: "images/nemo.png",
-      name: "The Overpowered Clownfish",
-      backName: "Nemo",
-      role: "The One Who Actually Has the Stats",
-      bio: "The real Nemo of the clan… except this version is ridiculously overpowered and still runs around with his favourite little backpack, stuffing every shiny crystal he sees into it like a hyperactive collector."
-
-   },
    {
       img: "images/notnemo.png",
   name: "Mexican Opossum-Fish",
